@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "대추밭 예약 알리미",
+  "version": "1.0.0",
+  "description": "네이버 플레이스 예약 버튼이 열리면 디스코드로 알림을 보냅니다.",
+  "permissions": [
+    "alarms",
+    "storage",
+    "notifications",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://map.naver.com/*",
+    "https://*.naver.com/*",
+    "https://discord.com/*",
+    "https://discordapp.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "대추밭 예약 알리미",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
